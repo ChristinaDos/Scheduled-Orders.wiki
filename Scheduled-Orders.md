@@ -9,5 +9,22 @@ With Scheduled Orders, you have the flexibility to schedule:
 * New Subscriptions: Whether or not they have related add-ons.
 * Assets: Plan for future asset needs without the hassle of last-minute orders.
 * One-off Products: Perfect for those occasional needs that can be anticipated ahead of time.
+Therefore, when there is at least one of the following order items, the order is not allowed to be scheduled:
+
+* Order items that increase a subscription’s quantity.
+
+* Order items that increase an add-on’s quantity.
+
+* Order items that upgrade a subscription.
+
+* Order items that upgrade a trial to paid subscription.
+
+* Order items for trials.
+
+* Order items for add-ons related to an existing subscription.
+
+* Order items that are not automatically executed.
+
+We are planning to support some of the above scenarios in the future.
 
 ## Order Statuses of Scheduled Orders
