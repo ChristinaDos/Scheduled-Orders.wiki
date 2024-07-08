@@ -38,3 +38,4 @@ To support the Scheduled Orders feature, we have introduced two new systemic Ord
   fulfilled.
 
 Both the Scheduled and Executing statuses are visible to all organizations (root and tenants), under the **BSS Setup > Sales > Orders > Order Status** list. This visibility ensures that you can always keep track of your scheduled orders and know exactly when they are being processed.
+
