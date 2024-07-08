@@ -25,6 +25,6 @@ Using the Scheduled Orders feature is incredibly simple and user-friendly. Here�
 * **Complete Your Order**: Once you’ve set your execution date and reviewed your order, click the Checkout button to proceed through the remaining steps 
   of the checkout process.
 * **Confirmation Step**: At the final checkout step called Confirmation, you will see messages confirming that your scheduled order is fully submitted 
-  to the system. You don’t need to take any further action—the system will handle the rest!
+  to the system. No further action is needed.
 
 
