@@ -1,5 +1,5 @@
-With Scheduled Orders feature, you can plan ahead and enjoy the peace of mind that comes with automated order execution. This feature is designed to make your life easier and your operations more efficient. Whether you're managing a business or planning for personal needs, the Scheduled Orders feature on the Storefront is here to revolutionize the way you shop.
-
+The Scheduled Orders Storefront feature empowers you and your customers to plan ahead by scheduling orders for future execution.
+Currently, the Scheduled Orders functionality is available exclusively for Tenant resellers. Standard resellers will have access to this feature in future updates.
 ## What are Scheduled Orders
 Scheduled Orders allow you to place orders now and have them executed at a future date of your choosing. This means that once you set up an order, our system will automatically process it on the specified date, ensuring everything is executed smoothly and on time.
 
