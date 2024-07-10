@@ -1,10 +1,9 @@
 Using the Scheduled Orders feature is incredibly simple and user-friendly. Here’s how you can start planning your orders with ease:
 
-* **Add Items to Your Basket**: Begin by shopping as you normally would. Browse through the Storefront and add the products or services you need to your 
+* **Add Items to Your Basket**: Browse through the Storefront and add the products or services you need to your 
   basket.
 
-* **Go to the Basket Items Page**: Once you have all the items you need, proceed to the Basket Items page. Here, you’ll see a summary of everything in your 
-  basket.
+* **Go to the Basket Items Page**: Once you have all the items you need, proceed to the Basket Items page. Here, you’ll see a summary of everything in your basket.
 
 * **Choose Your Order Execution**: Look for the “Order Execution” section on the Basket Items page. You’ll find a toggle switch with two options: Immediate 
   and Scheduled.
