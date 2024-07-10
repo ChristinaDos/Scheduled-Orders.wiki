@@ -60,14 +60,14 @@ Flexibility is at the core of our Scheduled Orders feature. If you need to chang
    select a new execution date within the allowed range.
 1. **Confirm Changes**: Once you've chosen your new date, click Submit. The system will update the execution date and log this change in the order 
    history.
-## System Updates During Rescheduling
+### System Updates During Rescheduling
 When you reschedule an order, our system performs the following updates:
 
 1. **Execution Date**: The new date replaces the old execution date.
 1. **Order History Log**: A new entry is added to the BSS Order History log, detailing the effective date and the reason for the change.
 This ensures that all changes are tracked and transparent.
 
-## Restrictions and Valid Dates
+### Restrictions and Valid Dates
 To maintain accuracy, there are some guidelines for selecting new dates:
 
 * **Date Range**: You can reschedule to any date from the day after the current date up to 60 days from the original scheduled execution date.
